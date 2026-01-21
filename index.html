@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Mouad Nachit — 1337 student. C/C++ and full‑stack developer portfolio." />
+    <title>Mouad Nachit — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <div class="bg" aria-hidden="true"></div>
+
+    <!-- Navigation Bar -->
+    <header id="home" class="site-header">
+      <nav class="nav container" aria-label="Primary">
+        <a class="brand" href="#home">
+          <span class="brand__dot" aria-hidden="true"></span>
+          <span class="brand__name">Mouad Nachit</span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+          Menu
+        </button>
+
+        <div id="nav-links" class="nav-links">
+          <a class="topmenu" href="#about-me">About</a>
+          <a class="topmenu" href="#skills">Skills</a>
+          <a class="topmenu" href="#projects">Projects</a>
+          <a class="topmenu" href="#recommendations">Recommendations</a>
+          <a class="topmenu topmenu--cta" href="#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero / About -->
+    <main>
+      <section id="about-me" class="section hero">
+        <div class="container hero__grid">
+          <div class="hero__copy">
+            <p class="pill">1337 coding school • C/C++ • Full‑stack</p>
+            <h1>
+              Hi, I'm <span class="accent">Mouad Nachit</span>
+              <span class="wave" aria-hidden="true">👋</span>
+            </h1>
+            <p class="lead">
+              1337 coding school student with strong foundations in C/C++ and full-stack web development.
+            Experienced in building scalable backend systems, real-time applications,
+             and containerized infrastructures using modern technologies.
+            </p>
+
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#projects">View projects</a>
+              <a class="btn btn--ghost" href="#contact">Contact me</a>
+            </div>
+
+            <div class="social" aria-label="Social links">
+              <a class="social__link tilt" data-tilt data-tilt-strength="8" href="https://github.com/monachit" target="_blank" rel="noopener noreferrer">
+                <img src="assets/icon-github.svg" alt="" aria-hidden="true" />
+                GitHub
+              </a>
+              <a class="social__link tilt" data-tilt data-tilt-strength="8" href="https://www.linkedin.com/in/moad-nachit-12772b270/" target="_blank" rel="noopener noreferrer">
+                <img src="assets/icon-linkedin.svg" alt="" aria-hidden="true" />
+                LinkedIn
+              </a>
+            </div>
+
+            <div class="hero__meta">
+              <div class="contact_info">
+                <img src="assets/icon-mail.svg" alt="" aria-hidden="true" />
+                <a href="mailto:moadnachit4@gmail.com">moadnachit4@gmail.com</a>
+              </div>
+              <div class="contact_info">
+                <img src="assets/icon-phone.svg" alt="" aria-hidden="true" />
+                <a href="tel:+13456764598">+212 674340646</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__visual">
+            <img class="avatar tilt" data-tilt data-tilt-strength="10" src="assets/mnachit.jpeg" alt="Mouad Nachit" />
+
+            <div class="cube-scene" aria-hidden="true">
+              <div class="cube" data-tilt data-tilt-strength="10">
+                <div class="cube-face cube-face--front">C</div>
+                <div class="cube-face cube-face--back">C++</div>
+                <div class="cube-face cube-face--right">JS</div>
+                <div class="cube-face cube-face--left">Node</div>
+                <div class="cube-face cube-face--top">SQL</div>
+                <div class="cube-face cube-face--bottom">Docker</div>
+              </div>
+            </div>
+
+            <div class="hero-card tilt" data-tilt data-tilt-strength="14">
+              <div class="hero-card__title">Currently focused on</div>
+              <div class="hero-card__body">Backend + real‑time + clean UI</div>
+            </div>
+          </div>
+        </div>
+      </section>
+              
+      <!-- Skills -->
+      <section id="skills" class="section">
+        <div class="container">
+          <div class="section__head">
+            <h2>Skills</h2>
+            <p class="muted">A few tools I like working with.</p>
+          </div>
+
+          <div class="grid grid--skills">
+            <div class="skill tilt" data-tilt>
+              <img src="assets/skill-html.svg" alt="HTML" />
+              <h3>HTML</h3>
+            </div>
+            <div class="skill tilt" data-tilt>
+              <img src="assets/skill-css.svg" alt="CSS" />
+              <h3>CSS</h3>
+            </div>
+            <div class="skill tilt" data-tilt>
+              <img src="assets/skill-js.svg" alt="JavaScript" />
+              <h3>JavaScript</h3>
+            </div>
+            <div class="skill tilt" data-tilt>
+              <img src="assets/skill-react.svg" alt="React" />
+              <h3>React</h3>
+            </div>
+            <div class="skill tilt" data-tilt>
+              <img src="assets/skill-next.svg" alt="Next.js" />
+              <h3>Next.js</h3>
+            </div>
+            <div class="skill tilt" data-tilt>
+              <img src="assets/skill-express.svg" alt="Express" />
+              <h3>Express</h3>
+            </div>
+            <div class="skill tilt" data-tilt>
+              <img src="assets/skill-nest.svg" alt="NestJS" />
+              <h3>NestJS</h3>
+            </div>
+            <div class="skill tilt" data-tilt>
+              <img src="assets/skill-postgres.svg" alt="Postgres" />
+              <h3>Postgres</h3>
+            </div>
+            <div class="skill tilt" data-tilt>
+              <img src="assets/skill-c.svg" alt="C" />
+              <h3>C</h3>
+            </div>
+            <div class="skill tilt" data-tilt>
+              <img src="assets/skill-cpp.svg" alt="C++" />
+              <h3>C++</h3>
+            </div>
+          </div>
+        </div>
+      </section>
+          
+      <!-- Projects -->
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section__head">
+            <h2>Projects</h2>
+            <p class="muted">A few things I’ve built recently.</p>
+          </div>
+
+          <div class="grid grid--projects" id="projects-container">
+            <article class="project-card tilt" data-tilt>
+              <div class="project-card__top">
+                <h3>Inception</h3>
+                <span class="badge">Docker</span>
+              </div>
+              <p>Containerized a multi-service web infrastructure using Docker.</p>
+            </article>
+
+            <article class="project-card tilt" data-tilt>
+              <div class="project-card__top">
+                <h3>ft_transcendence</h3>
+                <span class="badge">Real‑time</span>
+              </div>
+              <p>Developed a full‑stack web app with real‑time features.</p>
+            </article>
+
+            <article class="project-card tilt" data-tilt>
+              <div class="project-card__top">
+                <h3>ft_irc</h3>
+                <span class="badge">C++</span>
+              </div>
+              <p>Implemented an IRC server compliant with protocol specifications.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Recommendations -->
+      <section id="recommendations" class="section">
+        <div class="container">
+          <div class="section__head">
+            <h2>Recommendations</h2>
+            <p class="muted">What people say about working with me.</p>
+          </div>
+
+          <div class="all_recommendations" id="all_recommendations">
+        <div class="recommendation">
+          <span>&#8220;</span>
+          Mouad Nachit is a fast learner who quickly understands core web development concepts.
+           He shows a positive attitude, collaborates well with teams, and consistently takes initiative.
+          <span>&#8221;</span>
+        </div>
+        <div class="recommendation">
+          <span>&#8220;</span>
+          Mouad Nachit demonstrates strong problem-solving skills and a curious mindset. He asks insightful questions, adapts quickly to new technologies, 
+          and contributes effectively as a reliable team member.
+          <span>&#8221;</span>
+        </div>
+        <div class="recommendation">
+          <span>&#8220;</span>
+          Mouad Nachit is highly motivated and eager to grow as a web developer. He communicates clearly,
+           supports team goals, and shows leadership potential through initiative and responsibility.
+          <span>&#8221;</span>
+        </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Recommendation Form -->
+      <section id="contact" class="section">
+        <div class="container">
+          <div class="section__head">
+            <h2>Contact</h2>
+            <p class="muted">Send a message or leave a recommendation.</p>
+          </div>
+
+          <div class="form-shell">
+            <fieldset>
+              <legend class="introduction">Leave a Recommendation</legend>
+              <input type="text" placeholder="Name (Optional)" aria-label="Name (Optional)" />
+              <textarea id="new_recommendation" rows="8" placeholder="Message" aria-label="Message"></textarea>
+              <div class="flex_center">
+                <button id="recommend_btn" type="button" onclick="addRecommendation()">Submit</button>
+              </div>
+            </fieldset>
+          </div>
+        </div>
+      </section>
+
+    <div class="iconbutton" aria-label="Scroll to top">
+        <a href="#home" aria-label="Back to top">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+               stroke-width="1.5" stroke="white" width="63px">
+            <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M15 11.25l-3-3m0 0l-3 3m3-3v7.5
+                     M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+        </a>
+      </div>
+      
+
+    <div id="popup" class="popup flex_center" role="dialog" aria-live="polite" aria-label="Recommendation submitted">
+      <img src="assets/check.svg" alt="" aria-hidden="true"/>
+      <h3>Thanks for leaving a recommendation!</h3>
+      <button onclick="showPopup(false)">Ok</button>
+    </div>
+    </main>
+  </body>
+</html>
