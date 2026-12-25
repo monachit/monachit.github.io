@@ -2,264 +2,253 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Mouad Nachit — 1337 student. C/C++ and full‑stack developer portfolio." />
-    <title>Mouad Nachit — Portfolio</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="./style.css" />
-    <script src="./script.js" defer></script>
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#0c1511" />
+    <meta
+      name="description"
+      content="Mouad Nachit, full-stack developer and 1337 student in Morocco. A lakeside conversation about software, cybersecurity and the work in between."
+    />
+    <link rel="canonical" href="https://monachit.github.io/" />
+    <meta property="og:url" content="https://monachit.github.io/" />
+    <meta property="og:title" content="A conversation with Mouad Nachit" />
+    <meta
+      property="og:description"
+      content="Software engineering and cybersecurity, in six scenes by the lake."
+    />
+    <meta property="og:image" content="https://monachit.github.io/film/media/lake.webp" />
+    <title>Mouad Nachit — A conversation by the lake</title>
+    <link rel="icon" href="film/mark.svg" />
+    <link rel="stylesheet" href="film/style.css" />
   </head>
   <body>
-    <div class="bg" aria-hidden="true"></div>
-
-    <!-- Navigation Bar -->
-    <header id="home" class="site-header">
-      <nav class="nav container" aria-label="Primary">
-        <a class="brand" href="#home">
-          <span class="brand__dot" aria-hidden="true"></span>
-          <span class="brand__name">Mouad Nachit</span>
-        </a>
-
-        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
-          Menu
-        </button>
-
-        <div id="nav-links" class="nav-links">
-          <a class="topmenu" href="#about-me">About</a>
-          <a class="topmenu" href="#skills">Skills</a>
-          <a class="topmenu" href="#projects">Projects</a>
-          <a class="topmenu" href="#recommendations">Recommendations</a>
-          <a class="topmenu topmenu--cta" href="#contact">Contact</a>
-        </div>
-      </nav>
-    </header>
-
-    <!-- Hero / About -->
-    <main>
-      <section id="about-me" class="section hero">
-        <div class="container hero__grid">
-          <div class="hero__copy">
-            <p class="pill">1337 coding school • C/C++ • Full‑stack</p>
-            <h1>
-              Hi, I'm <span class="accent">Mouad Nachit</span>
-              <span class="wave" aria-hidden="true">👋</span>
-            </h1>
-            <p class="lead">
-              1337 coding school student with strong foundations in C/C++ and full-stack web development.
-            Experienced in building scalable backend systems, real-time applications,
-             and containerized infrastructures using modern technologies.
-            </p>
-
-            <div class="hero__actions">
-              <a class="btn btn--primary" href="#projects">View projects</a>
-              <a class="btn btn--ghost" href="#contact">Contact me</a>
-            </div>
-
-            <div class="social" aria-label="Social links">
-              <a class="social__link tilt" data-tilt data-tilt-strength="8" href="https://github.com/monachit" target="_blank" rel="noopener noreferrer">
-                <img src="assets/icon-github.svg" alt="" aria-hidden="true" />
-                GitHub
-              </a>
-              <a class="social__link tilt" data-tilt data-tilt-strength="8" href="https://www.linkedin.com/in/moad-nachit-12772b270/" target="_blank" rel="noopener noreferrer">
-                <img src="assets/icon-linkedin.svg" alt="" aria-hidden="true" />
-                LinkedIn
-              </a>
-            </div>
-
-            <div class="hero__meta">
-              <div class="contact_info">
-                <img src="assets/icon-mail.svg" alt="" aria-hidden="true" />
-                <a href="mailto:moadnachit4@gmail.com">moadnachit4@gmail.com</a>
-              </div>
-              <div class="contact_info">
-                <img src="assets/icon-phone.svg" alt="" aria-hidden="true" />
-                <a href="tel:+13456764598">+212 674340646</a>
-              </div>
-            </div>
-          </div>
-
-          <div class="hero__visual">
-            <img class="avatar tilt" data-tilt data-tilt-strength="10" src="assets/mnachit.jpeg" alt="Mouad Nachit" />
-
-            <div class="cube-scene" aria-hidden="true">
-              <div class="cube" data-tilt data-tilt-strength="10">
-                <div class="cube-face cube-face--front">C</div>
-                <div class="cube-face cube-face--back">C++</div>
-                <div class="cube-face cube-face--right">JS</div>
-                <div class="cube-face cube-face--left">Node</div>
-                <div class="cube-face cube-face--top">SQL</div>
-                <div class="cube-face cube-face--bottom">Docker</div>
-              </div>
-            </div>
-
-            <div class="hero-card tilt" data-tilt data-tilt-strength="14">
-              <div class="hero-card__title">Currently focused on</div>
-              <div class="hero-card__body">Backend + real‑time + clean UI</div>
-            </div>
-          </div>
-        </div>
-      </section>
-              
-      <!-- Skills -->
-      <section id="skills" class="section">
-        <div class="container">
-          <div class="section__head">
-            <h2>Skills</h2>
-            <p class="muted">A few tools I like working with.</p>
-          </div>
-
-          <div class="grid grid--skills">
-            <div class="skill tilt" data-tilt>
-              <img src="assets/skill-html.svg" alt="HTML" />
-              <h3>HTML</h3>
-            </div>
-            <div class="skill tilt" data-tilt>
-              <img src="assets/skill-css.svg" alt="CSS" />
-              <h3>CSS</h3>
-            </div>
-            <div class="skill tilt" data-tilt>
-              <img src="assets/skill-js.svg" alt="JavaScript" />
-              <h3>JavaScript</h3>
-            </div>
-            <div class="skill tilt" data-tilt>
-              <img src="assets/skill-react.svg" alt="React" />
-              <h3>React</h3>
-            </div>
-            <div class="skill tilt" data-tilt>
-              <img src="assets/skill-next.svg" alt="Next.js" />
-              <h3>Next.js</h3>
-            </div>
-            <div class="skill tilt" data-tilt>
-              <img src="assets/skill-express.svg" alt="Express" />
-              <h3>Express</h3>
-            </div>
-            <div class="skill tilt" data-tilt>
-              <img src="assets/skill-nest.svg" alt="NestJS" />
-              <h3>NestJS</h3>
-            </div>
-            <div class="skill tilt" data-tilt>
-              <img src="assets/skill-postgres.svg" alt="Postgres" />
-              <h3>Postgres</h3>
-            </div>
-            <div class="skill tilt" data-tilt>
-              <img src="assets/skill-c.svg" alt="C" />
-              <h3>C</h3>
-            </div>
-            <div class="skill tilt" data-tilt>
-              <img src="assets/skill-cpp.svg" alt="C++" />
-              <h3>C++</h3>
-            </div>
-          </div>
-        </div>
-      </section>
-          
-      <!-- Projects -->
-      <section class="section" id="projects">
-        <div class="container">
-          <div class="section__head">
-            <h2>Projects</h2>
-            <p class="muted">A few things I’ve built recently.</p>
-          </div>
-
-          <div class="grid grid--projects" id="projects-container">
-            <article class="project-card tilt" data-tilt>
-              <div class="project-card__top">
-                <h3>Inception</h3>
-                <span class="badge">Docker</span>
-              </div>
-              <p>Containerized a multi-service web infrastructure using Docker.</p>
-            </article>
-
-            <article class="project-card tilt" data-tilt>
-              <div class="project-card__top">
-                <h3>ft_transcendence</h3>
-                <span class="badge">Real‑time</span>
-              </div>
-              <p>Developed a full‑stack web app with real‑time features.</p>
-            </article>
-
-            <article class="project-card tilt" data-tilt>
-              <div class="project-card__top">
-                <h3>ft_irc</h3>
-                <span class="badge">C++</span>
-              </div>
-              <p>Implemented an IRC server compliant with protocol specifications.</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- Recommendations -->
-      <section id="recommendations" class="section">
-        <div class="container">
-          <div class="section__head">
-            <h2>Recommendations</h2>
-            <p class="muted">What people say about working with me.</p>
-          </div>
-
-          <div class="all_recommendations" id="all_recommendations">
-        <div class="recommendation">
-          <span>&#8220;</span>
-          Mouad Nachit is a fast learner who quickly understands core web development concepts.
-           He shows a positive attitude, collaborates well with teams, and consistently takes initiative.
-          <span>&#8221;</span>
-        </div>
-        <div class="recommendation">
-          <span>&#8220;</span>
-          Mouad Nachit demonstrates strong problem-solving skills and a curious mindset. He asks insightful questions, adapts quickly to new technologies, 
-          and contributes effectively as a reliable team member.
-          <span>&#8221;</span>
-        </div>
-        <div class="recommendation">
-          <span>&#8220;</span>
-          Mouad Nachit is highly motivated and eager to grow as a web developer. He communicates clearly,
-           supports team goals, and shows leadership potential through initiative and responsibility.
-          <span>&#8221;</span>
-        </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Recommendation Form -->
-      <section id="contact" class="section">
-        <div class="container">
-          <div class="section__head">
-            <h2>Contact</h2>
-            <p class="muted">Send a message or leave a recommendation.</p>
-          </div>
-
-          <div class="form-shell">
-            <fieldset>
-              <legend class="introduction">Leave a Recommendation</legend>
-              <input type="text" placeholder="Name (Optional)" aria-label="Name (Optional)" />
-              <textarea id="new_recommendation" rows="8" placeholder="Message" aria-label="Message"></textarea>
-              <div class="flex_center">
-                <button id="recommend_btn" type="button" onclick="addRecommendation()">Submit</button>
-              </div>
-            </fieldset>
-          </div>
-        </div>
-      </section>
-
-    <div class="iconbutton" aria-label="Scroll to top">
-        <a href="#home" aria-label="Back to top">
-          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
-               stroke-width="1.5" stroke="white" width="63px">
-            <path stroke-linecap="round" stroke-linejoin="round"
-                  d="M15 11.25l-3-3m0 0l-3 3m3-3v7.5
-                     M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-          </svg>
-        </a>
-      </div>
-      
-
-    <div id="popup" class="popup flex_center" role="dialog" aria-live="polite" aria-label="Recommendation submitted">
-      <img src="assets/check.svg" alt="" aria-hidden="true"/>
-      <h3>Thanks for leaving a recommendation!</h3>
-      <button onclick="showPopup(false)">Ok</button>
+    <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7" /></symbol>
+        <symbol id="link" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" /></symbol>
+        <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5" /></symbol>
+        <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5" /></symbol>
+        <symbol id="copy" viewBox="0 0 24 24">
+          <rect x="8" y="8" width="12" height="13" rx="2" />
+          <path d="M15 5V3H3v13h2" />
+        </symbol>
+        <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16" /></symbol>
+      </defs>
+    </svg>
+    <div id="landscape" aria-hidden="true">
+      <picture class="current"
+        ><source media="(max-aspect-ratio: 4/5)" srcset="film/media/vertical.webp" />
+        <img fetchpriority="high" src="film/media/lake.webp" alt=""
+      /></picture>
+      <picture><img src="film/media/portrait.webp" alt="" /></picture>
+      <picture><img src="film/media/notes.webp" alt="" /></picture>
+      <picture><img src="film/media/woods.webp" alt="" /></picture>
+      <picture><img src="film/media/reflections.webp" alt="" /></picture>
+      <picture><img src="film/media/after.webp" alt="" /></picture>
+      <div class="color"></div>
+      <canvas id="light"></canvas>
     </div>
+    <header>
+      <a href="#home" class="signature" aria-label="Mouad Nachit, home"><img alt="" src="film/mark.svg" /></a>
+      <nav aria-label="Portfolio" id="nav">
+        <a href="#home" aria-current="page">Home</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#cybersecurity">Cybersecurity</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="settings">
+        <button id="listen" aria-pressed="false" aria-label="Lakeside soundtrack">
+          <span class="waves" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+          <span id="sound-text">Sound off</span>
+        </button>
+        <button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
+      </div>
+    </header>
+    <main id="story">
+      <section id="home" aria-labelledby="name" class="current">
+        <div class="inner">
+          <p class="kicker">A conversation with</p>
+          <h1 id="name">Mouad <em>Nachit</em></h1>
+          <p class="role">Full-stack Developer <i></i> Cybersecurity</p>
+          <a class="begin" href="#about"
+            ><span class="play"
+              ><svg viewBox="0 0 20 20">
+                <path
+                  d="M5.7 3.6Q5.7 2.5 6.8 3.1L17 9.35Q18 10 17 10.65L6.8 16.9Q5.7 17.5 5.7 16.4Z"
+                /></svg></span
+            >Begin the conversation</a
+          >
+          <noscript
+            ><p>
+              <a href="Mouad-Nachit-CV.pdf">Read Mouad’s CV</a> or enable JavaScript to explore the
+              conversation.
+            </p></noscript
+          >
+        </div>
+      </section>
+      <section id="about" aria-labelledby="q1" hidden>
+        <div class="inner">
+          <p class="kicker">About me</p>
+          <h2 id="q1">“Where did it <em>start?</em>”</h2>
+          <div class="answer">
+            <p>
+              I’m Mouad, a full-stack developer from Kenitra, Morocco. I first studied maths and computer
+              science at Sultan Moulay Slimane University. In 2024, I joined 1337 in Benguerir.
+            </p>
+            <p>
+              At 1337, another student sits down with you and asks why your code works. I like that moment.
+              Sometimes explaining a decision is how I find the flaw in it.
+            </p>
+          </div>
+          <button class="detail" data-note="bio">
+            Education &amp; skills <svg><use href="#plus" /></svg>
+          </button>
+          <a class="continue" href="#experience"
+            >My internship <svg><use href="#arrow" /></svg
+          ></a>
+        </div>
+      </section>
+      <section id="experience" aria-labelledby="q2" hidden>
+        <div class="inner">
+          <p class="kicker">Experience</p>
+          <h2 id="q2">“When did it feel <em>real?</em>”</h2>
+          <div class="answer">
+            <p>
+              At Zynerator, when I had to think about the person on the other side of a file upload. What if
+              they needed to replace a document? What would happen to the original?
+            </p>
+            <p>
+              During my internship, I built a document workflow for a career management platform serving
+              Morocco’s public sector. I connected an Angular interface to Spring Boot APIs and MinIO storage.
+            </p>
+          </div>
+          <button class="detail" data-note="internship">
+            Zynerator · Mar – Sep 2026 <svg><use href="#plus" /></svg>
+          </button>
+          <a class="continue" href="#projects"
+            >Selected projects <svg><use href="#arrow" /></svg
+          ></a>
+        </div>
+      </section>
+      <section id="projects" aria-labelledby="q3" hidden>
+        <div class="inner">
+          <p class="kicker">Selected projects</p>
+          <h2 id="q3">“What have you <em>built?</em>”</h2>
+          <p class="answer">Three projects, each with a different question about how systems behave.</p>
+          <div class="works">
+            <button data-note="medbook">
+              <strong>MedBook</strong><span>Appointment booking</span><svg><use href="#plus" /></svg>
+            </button>
+            <button data-note="irc">
+              <strong>ft_irc</strong><span>Network programming</span><svg><use href="#plus" /></svg>
+            </button>
+            <button data-note="inception">
+              <strong>Inception</strong><span>Infrastructure</span><svg><use href="#plus" /></svg>
+            </button>
+          </div>
+          <a class="continue" href="#cybersecurity"
+            >Why cybersecurity <svg><use href="#arrow" /></svg
+          ></a>
+        </div>
+      </section>
+      <section id="cybersecurity" aria-labelledby="q4" hidden>
+        <div class="inner">
+          <p class="kicker">Cybersecurity</p>
+          <h2 id="q4">“What keeps you <em>curious?</em>”</h2>
+          <div class="answer">
+            <p>
+              When I build a feature, I know how I expect someone to use it. I keep wondering what happens
+              when they do something I never planned for.
+            </p>
+            <p>
+              That’s what draws me to penetration testing and red teaming. At 1337, I’m working toward RNCP
+              Level 7 in IT architecture, focusing on information systems and networks.
+            </p>
+          </div>
+          <button class="detail" data-note="security">
+            My RNCP 7 path <svg><use href="#plus" /></svg>
+          </button>
+          <a class="continue" href="#contact"
+            >Get in touch <svg><use href="#arrow" /></svg
+          ></a>
+        </div>
+      </section>
+      <section id="contact" aria-labelledby="q5" hidden>
+        <div class="inner">
+          <p class="kicker">Contact</p>
+          <h2 id="q5">“Can we keep <em>talking?</em>”</h2>
+          <div class="answer">
+            <p>
+              I’d like that. If you’re building a product, looking for a developer, or working in
+              cybersecurity, tell me what you’re working on.
+            </p>
+          </div>
+          <div class="address">
+            <a href="mailto:moadnachit4@gmail.com">moadnachit4@gmail.com</a
+            ><button id="copy-email" aria-label="Copy email address">
+              <svg><use href="#copy" /></svg>
+            </button>
+          </div>
+          <p class="place">Kenitra, Morocco <span></span> <time id="local"></time></p>
+          <a class="continue" href="#home"
+            >Back to the lake <svg><use href="#arrow" /></svg
+          ></a>
+        </div>
+      </section>
     </main>
+    <footer>
+      <div class="socials">
+        <a href="https://github.com/monachit" target="_blank" rel="noopener noreferrer" aria-label="GitHub"
+          ><svg viewBox="0 0 24 24" class="brand">
+            <path
+              d="M12 1.8a10.4 10.4 0 0 0-3.3 20.27c.52.1.71-.23.71-.5v-1.92c-2.91.63-3.51-1.24-3.51-1.24-.48-1.21-1.16-1.54-1.16-1.54-.95-.65.07-.64.07-.64 1.05.08 1.6 1.07 1.6 1.07.93 1.59 2.45 1.13 3.05.86.1-.68.37-1.14.66-1.4-2.32-.27-4.75-1.15-4.75-5.16 0-1.14.4-2.08 1.07-2.8-.11-.26-.46-1.32.1-2.76 0 0 .88-.28 2.87 1.07a9.83 9.83 0 0 1 5.21 0c1.99-1.35 2.86-1.07 2.86-1.07.57 1.44.21 2.5.11 2.76.67.72 1.07 1.66 1.07 2.8 0 4.02-2.45 4.89-4.77 5.15.37.32.7.96.7 1.95v2.87c0 .28.18.6.72.5A10.4 10.4 0 0 0 12 1.8Z"
+            /></svg
+        ></a>
+        <a
+          href="https://linkedin.com/in/monachit"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="LinkedIn"
+          ><svg viewBox="0 0 24 24" class="brand">
+            <path
+              fill-rule="evenodd"
+              d="M4.5 2.5h15q2 0 2 2v15q0 2-2 2h-15q-2 0-2-2v-15q0-2 2-2Zm1.1 7v9h2.8v-9zm1.4-4.4a1.65 1.65 0 1 0 0 3.3 1.65 1.65 0 0 0 0-3.3Zm3.4 4.4v9h2.8v-4.45c0-2.88 3.35-3 3.35 0v4.45h2.85v-5.3c0-4.56-4.5-4.46-6.28-2.52V9.5Z"
+            /></svg
+        ></a>
+        <a href="mailto:moadnachit4@gmail.com" aria-label="Email Mouad"
+          ><svg viewBox="0 0 24 24">
+            <rect x="2" y="4.5" width="20" height="15" rx="2.5" />
+            <path d="m3 6 9 7 9-7" /></svg
+        ></a>
+        <i></i>
+        <a class="cv" href="Mouad-Nachit-CV.pdf" download="Mouad-Nachit-CV.pdf"
+          ><span>Download CV</span><svg><use href="#download" /></svg
+        ></a>
+      </div>
+      <div class="pager">
+        <div class="counter" aria-hidden="true">
+          <span id="count">01</span>
+          <div class="track"><i></i></div>
+          06
+        </div>
+        <button id="prev" aria-label="Previous scene">
+          <svg><use href="#arrow" /></svg>
+        </button>
+        <button id="next" aria-label="Next scene">
+          <svg><use href="#arrow" /></svg>
+        </button>
+      </div>
+    </footer>
+    <dialog aria-labelledby="note-title" id="note">
+      <button class="close" aria-label="Close">
+        <svg><use href="#close" /></svg>
+      </button>
+      <article></article>
+    </dialog>
+    <div class="sr" role="status" id="spoken"></div>
+    <div id="message" role="status"></div>
+    <audio id="forest" preload="none" src="film/media/lakeside.mp3" loop></audio>
+    <script src="film/story.js"></script>
   </body>
 </html>
