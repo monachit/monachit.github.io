@@ -2,7 +2,7 @@ const one = (selector) => document.querySelector(selector);
 const all = (selector) => Array.from(document.querySelectorAll(selector));
 const sections = all('#story section');
 const frames = all('#landscape picture');
-const links = all('#nav a');
+const links = all('#nav button');
 const sound = one('#forest');
 const toggle = one('#listen');
 const note = one('#note');
@@ -212,12 +212,16 @@ function setMenu(open) {
 menu.onclick = () => setMenu(!header.classList.contains('expanded'));
 narrow.addEventListener('change', () => setMenu(false));
 
-// A direct link to every scene. History navigation restores the requested scene.
-function fromHash() {
-  return Math.max(
-    0,
-    sections.findIndex((s) => '#' + s.id === location.hash)
-  );
+// Keep scene changes in session history and accept bookmarks from the hash-based version.
+function restoreScene() {
+  const id = location.hash.slice(1) || history.state?.scene;
+  const index = Math.max(0, sections.findIndex((section) => section.id === id));
+  if (location.hash || history.state?.scene !== sections[index].id) {
+    const clean = new URL(location.href);
+    clean.hash = '';
+    history.replaceState({ scene: sections[index].id }, '', clean);
+  }
+  show(index, false);
 }
 const indexOf = (index) => (index + sections.length) % sections.length;
 const number = (n) => String(n).padStart(2, '0');
@@ -226,8 +230,7 @@ function show(index, save = true) {
   setMenu(false);
   scene = indexOf(index);
   const active = sections[scene];
-  const hash = '#' + active.id;
-  if (save && location.hash !== hash) history.pushState(null, '', hash);
+  if (save && history.state?.scene !== active.id) history.pushState({ scene: active.id }, '');
   sections.forEach((section, i) => {
     section.hidden = i !== scene;
     section.classList.toggle('current', i === scene);
@@ -245,17 +248,17 @@ function show(index, save = true) {
   one('#spoken').textContent = links[scene].textContent + ', scene ' + (scene + 1) + ' of ' + sections.length;
   document.title = 'Mouad Nachit — ' + (scene ? links[scene].textContent : 'A conversation by the lake');
 }
-all('a[href^="#"]').forEach((link) =>
-  link.addEventListener('click', (event) => {
-    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-    event.preventDefault();
-    show(sections.findIndex((section) => '#' + section.id === link.hash));
-  })
-);
+all('button[aria-controls]').forEach((button) => {
+  const index = sections.findIndex((section) => section.id === button.getAttribute('aria-controls'));
+  if (index >= 0) button.addEventListener('click', () => show(index));
+});
 one('#prev').onclick = () => show(scene - 1);
 one('#next').onclick = () => show(scene + 1);
-addEventListener('hashchange', () => show(fromHash(), false));
-show(fromHash(), false);
+addEventListener('popstate', restoreScene);
+addEventListener('hashchange', () => {
+  if (location.hash) restoreScene();
+});
+restoreScene();
 
 addEventListener('keydown', (event) => {
   if (note.open || event.altKey || event.ctrlKey || event.metaKey) return;

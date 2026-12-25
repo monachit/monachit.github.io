@@ -18,7 +18,7 @@
     <meta property="og:image" content="https://monachit.github.io/film/media/lake.webp" />
     <title>Mouad Nachit — A conversation by the lake</title>
     <link rel="icon" href="film/mark.svg" />
-    <link rel="stylesheet" href="film/style.css" />
+    <link rel="stylesheet" href="film/style.css?v=2" />
   </head>
   <body>
     <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -48,14 +48,14 @@
       <canvas id="light"></canvas>
     </div>
     <header>
-      <a href="#home" class="signature" aria-label="Mouad Nachit, home"><img alt="" src="film/mark.svg" /></a>
+      <button type="button" aria-controls="home" class="signature" aria-label="Mouad Nachit, home"><img alt="" src="film/mark.svg" /></button>
       <nav aria-label="Portfolio" id="nav">
-        <a href="#home" aria-current="page">Home</a>
-        <a href="#about">About</a>
-        <a href="#experience">Experience</a>
-        <a href="#projects">Projects</a>
-        <a href="#cybersecurity">Cybersecurity</a>
-        <a href="#contact">Contact</a>
+        <button type="button" aria-controls="home" aria-current="page">Home</button>
+        <button type="button" aria-controls="about">About</button>
+        <button type="button" aria-controls="experience">Experience</button>
+        <button type="button" aria-controls="projects">Projects</button>
+        <button type="button" aria-controls="cybersecurity">Cybersecurity</button>
+        <button type="button" aria-controls="contact">Contact</button>
       </nav>
       <div class="settings">
         <button id="listen" aria-pressed="false" aria-label="Lakeside soundtrack">
@@ -71,14 +71,13 @@
           <p class="kicker">A conversation with</p>
           <h1 id="name">Mouad <em>Nachit</em></h1>
           <p class="role">Full-stack Developer <i></i> Cybersecurity</p>
-          <a class="begin" href="#about"
+          <button type="button" class="begin" aria-controls="about"
             ><span class="play"
               ><svg viewBox="0 0 20 20">
                 <path
                   d="M5.7 3.6Q5.7 2.5 6.8 3.1L17 9.35Q18 10 17 10.65L6.8 16.9Q5.7 17.5 5.7 16.4Z"
                 /></svg></span
-            >Begin the conversation</a
-          >
+            >Begin the conversation</button>
           <noscript
             ><p>
               <a href="Mouad-Nachit-CV.pdf">Read Mouad’s CV</a> or enable JavaScript to explore the
@@ -104,9 +103,9 @@
           <button class="detail" data-note="bio">
             Education &amp; skills <svg><use href="#plus" /></svg>
           </button>
-          <a class="continue" href="#experience"
+          <button type="button" class="continue" aria-controls="experience"
             >My internship <svg><use href="#arrow" /></svg
-          ></a>
+          ></button>
         </div>
       </section>
       <section id="experience" aria-labelledby="q2" hidden>
@@ -126,9 +125,9 @@
           <button class="detail" data-note="internship">
             Zynerator · Mar – Sep 2026 <svg><use href="#plus" /></svg>
           </button>
-          <a class="continue" href="#projects"
+          <button type="button" class="continue" aria-controls="projects"
             >Selected projects <svg><use href="#arrow" /></svg
-          ></a>
+          ></button>
         </div>
       </section>
       <section id="projects" aria-labelledby="q3" hidden>
@@ -147,9 +146,9 @@
               <strong>Inception</strong><span>Infrastructure</span><svg><use href="#plus" /></svg>
             </button>
           </div>
-          <a class="continue" href="#cybersecurity"
+          <button type="button" class="continue" aria-controls="cybersecurity"
             >Why cybersecurity <svg><use href="#arrow" /></svg
-          ></a>
+          ></button>
         </div>
       </section>
       <section id="cybersecurity" aria-labelledby="q4" hidden>
@@ -169,9 +168,9 @@
           <button class="detail" data-note="security">
             My RNCP 7 path <svg><use href="#plus" /></svg>
           </button>
-          <a class="continue" href="#contact"
+          <button type="button" class="continue" aria-controls="contact"
             >Get in touch <svg><use href="#arrow" /></svg
-          ></a>
+          ></button>
         </div>
       </section>
       <section id="contact" aria-labelledby="q5" hidden>
@@ -191,9 +190,9 @@
             </button>
           </div>
           <p class="place">Kenitra, Morocco <span></span> <time id="local"></time></p>
-          <a class="continue" href="#home"
+          <button type="button" class="continue" aria-controls="home"
             >Back to the lake <svg><use href="#arrow" /></svg
-          ></a>
+          ></button>
         </div>
       </section>
     </main>
@@ -249,6 +248,6 @@
     <div class="sr" role="status" id="spoken"></div>
     <div id="message" role="status"></div>
     <audio id="forest" preload="none" src="film/media/lakeside.mp3" loop></audio>
-    <script src="film/story.js"></script>
+    <script src="film/story.js?v=2"></script>
   </body>
 </html>

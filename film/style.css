@@ -206,14 +206,14 @@ nav {
   transform: translateX(-50%);
   white-space: nowrap;
 }
-nav a {
+nav button {
   position: relative;
   padding: 9px 0;
   text-shadow: 0 1px 7px #0b100ec9;
   color: #f4f2e9f2;
   transition: color 0.3s;
 }
-nav a:after {
+nav button:after {
   position: absolute;
   content: '';
   bottom: 0;
@@ -224,12 +224,12 @@ nav a:after {
   background: var(--accent);
   transition: transform 0.45s var(--ease);
 }
-nav a[aria-current],
-nav a:hover {
+nav button[aria-current],
+nav button:hover {
   color: white;
 }
-nav a[aria-current]:after,
-nav a:hover:after {
+nav button[aria-current]:after,
+nav button:hover:after {
   transform: translateX(-50%) scaleX(1);
 }
 #listen {
@@ -766,14 +766,14 @@ dialog .out {
     gap: clamp(10px, 2svh, 30px);
     font: clamp(30px, 5.1svh, 62px) / 1 Display, serif;
   }
-  .expanded nav a {
+  .expanded nav button {
     padding: 4px 0;
   }
-  .expanded nav a[aria-current] {
+  .expanded nav button[aria-current] {
     font-style: italic;
     color: var(--accent);
   }
-  .expanded nav a:after {
+  .expanded nav button:after {
     display: none;
   }
 }
